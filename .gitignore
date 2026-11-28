@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Raw data and generated results
+data/raw/
+outputs/
+*.csv
+*.txt
+*.png
+*.json
+!requirements.txt
+!README.md
+!.zenodo.json
+!CITATION.cff
+arrival_cache.csv
+
+# Logs, checkpoints, temporary files
+*.log
+*.pt
+*.pth
+*.ckpt
+*.tmp
+.DS_Store
