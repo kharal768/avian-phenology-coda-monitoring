@@ -1,0 +1,9 @@
+# Versions below are those verified by a complete run of both scripts.
+# The code uses only standard APIs; nearby versions are expected to work but are untested.
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+seaborn==0.13.2

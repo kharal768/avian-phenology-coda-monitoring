@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: A Compositional Spatio-Temporal Framework for Monitoring Avian Phenology in the Pied Flycatcher (Ficedula hypoleuca): Trend Detection, Anomaly Flags and Design Limits"
+type: software
+version: 1.0.0
+date-released: 2026-11-28
+license: MIT
+repository-code: "https://github.com/kharal768/avian-phenology-coda-monitoring"
+abstract: "Python code that reproduces the analyses of the paper: compositional (isometric log-ratio) encoding of Pied Flycatcher spring arrival timing in Finland, Phase I and Phase II Hotelling T2 monitoring, median and first-arrival trend analyses, and sampling-effort, power and design analyses."
+keywords:
+  - phenology
+  - Ficedula hypoleuca
+  - compositional data analysis
+  - statistical process control
+  - Hotelling T2
+  - extreme value regression
+authors:
+  - family-names: Imran
+    given-names: Muhammad
+    orcid: "https://orcid.org/0000-0003-0592-4635"
+    affiliation: "College of Management and Economics, Tianjin University, China"
+  - family-names: Zaidi
+    given-names: Fatima Sehar
+    affiliation: "Department of Biological and Environmental Science, University of Jyvaskyla, Finland"
